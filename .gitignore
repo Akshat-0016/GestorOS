@@ -1,0 +1,26 @@
+# Virtual Environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Trained Models
+*.pth
+
+# Datasets
+*.csv
+
+# Screenshots
+*.png
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+gestureOS.zip
+gestureOS_technical_reference.html
